@@ -8,7 +8,7 @@
 //! * [`client`] sends queries over UDP or TCP, with retries, several
 //!   servers and TCP fallback on truncation.
 //!
-//! ```ignore
+//! ```no_run
 //! use dig_rs::client::Client;
 //! use dig_rs::wire::{Name, RType};
 //!
@@ -22,6 +22,7 @@
 //! The rest ([`args`], [`dig`], [`trace`], [`json`]) is dig's command line
 //! and output, kept in the library so it can be tested and reused.
 
+pub mod client;
 pub mod codec;
 pub mod rdata;
 pub mod text;
@@ -43,6 +44,8 @@ pub enum Error {
     Syntax(String),
     /// There was no server to ask.
     NoServers,
+    /// The server answered SERVFAIL and the client was told to go on.
+    ServFail(Box<client::Response>),
 }
 
 impl fmt::Display for Error {
@@ -62,6 +65,7 @@ impl fmt::Display for Error {
             Error::Malformed(s) => write!(f, "{s}"),
             Error::Syntax(s) => write!(f, "{s}"),
             Error::NoServers => f.write_str("no servers could be reached"),
+            Error::ServFail(_) => f.write_str("SERVFAIL"),
         }
     }
 }
