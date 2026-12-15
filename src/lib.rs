@@ -22,10 +22,14 @@
 //! The rest ([`args`], [`dig`], [`trace`], [`json`]) is dig's command line
 //! and output, kept in the library so it can be tested and reused.
 
+pub mod args;
 pub mod client;
 pub mod codec;
+pub mod dig;
+pub mod json;
 pub mod rdata;
 pub mod text;
+pub mod trace;
 pub mod wire;
 
 use std::fmt;
