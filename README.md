@@ -220,8 +220,8 @@ Differences:
 
 ## Documentation
 
-The docs site at https://rangertaha.github.io/dig-rs/ goes live once Pages
-publishes from a version tag. The library API is documented on
+The docs site at https://rangertaha.github.io/dig-rs/ goes live once the
+Pages workflow is run. The library API is documented on
 [docs.rs](https://docs.rs/dig-rs). See also
 [CONTRIBUTING.md](CONTRIBUTING.md) and the [CHANGELOG](CHANGELOG.md).
 
