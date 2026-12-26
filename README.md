@@ -1,14 +1,12 @@
 # dig-rs
 
 [![Build](https://github.com/rangertaha/dig-rs/actions/workflows/release.yml/badge.svg)](https://github.com/rangertaha/dig-rs/actions/workflows/release.yml)
-[![Coverage](https://img.shields.io/endpoint?url=https://rangertaha.github.io/dig-rs/coverage.json)](https://rangertaha.github.io/dig-rs/)
-[![Release](https://img.shields.io/github/v/release/rangertaha/dig-rs)](https://github.com/rangertaha/dig-rs/releases/latest)
 [![crates.io](https://img.shields.io/crates/v/dig-rs.svg)](https://crates.io/crates/dig-rs)
-[![Docs](https://img.shields.io/badge/docs-site-blue.svg)](https://rangertaha.github.io/dig-rs/)
+[![Docs](https://img.shields.io/badge/docs-guide-blue.svg)](docs/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Rust 1.88+](https://img.shields.io/badge/rust-1.88%2B-orange.svg)](https://www.rust-lang.org)
 [![Dependencies](https://deps.rs/repo/github/rangertaha/dig-rs/status.svg)](https://deps.rs/repo/github/rangertaha/dig-rs)
-[![Downloads](https://img.shields.io/github/downloads/rangertaha/dig-rs/total)](https://github.com/rangertaha/dig-rs/releases)
+[![Downloads](https://img.shields.io/crates/d/dig-rs.svg)](https://crates.io/crates/dig-rs)
 [![Stars](https://img.shields.io/github/stars/rangertaha/dig-rs)](https://github.com/rangertaha/dig-rs/stargazers)
 
 A Rust rewrite of BIND's `dig`. It sends DNS queries over UDP or TCP and prints the replies the way dig does, so scripts and habits built around dig carry over (see [Compared with dig](#compared-with-dig)). It is also a library crate with a small query API, meant as the base for other DNS tools.
@@ -30,6 +28,14 @@ A Rust rewrite of BIND's `dig`. It sends DNS queries over UDP or TCP and prints 
 
 ## Installation
 
+From crates.io:
+
+```bash
+cargo install dig-rs
+```
+
+There is no GitHub release yet. Until there is one, build the packages below with `make deb rpm` (needs cargo-deb and cargo-generate-rpm).
+
 Download the `.deb`, `.rpm` or tarball for x86_64 or aarch64 from the
 [Releases](https://github.com/rangertaha/dig-rs/releases) page. All of them
 hold a static binary, so they install on any distribution release. They
@@ -39,12 +45,6 @@ include the man page and bash, zsh and fish completions.
 sudo dpkg -i dig-rs_0.1.0-1_amd64.deb      # or _arm64.deb
 # or
 sudo rpm -i dig-rs-0.1.0-1.x86_64.rpm      # or .aarch64.rpm
-```
-
-From crates.io:
-
-```bash
-cargo install dig-rs
 ```
 
 From source:
