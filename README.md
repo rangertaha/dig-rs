@@ -3,7 +3,7 @@
 [![Build](https://github.com/rangertaha/dig-rs/actions/workflows/release.yml/badge.svg)](https://github.com/rangertaha/dig-rs/actions/workflows/release.yml)
 [![Release](https://img.shields.io/github/v/release/rangertaha/dig-rs)](https://github.com/rangertaha/dig-rs/releases/latest)
 [![crates.io](https://img.shields.io/crates/v/dig-rs.svg)](https://crates.io/crates/dig-rs)
-[![Docs](https://img.shields.io/badge/docs-guide-blue.svg)](docs/)
+[![Docs](https://img.shields.io/badge/docs-guide-blue.svg)](https://rangertaha.github.io/dig-rs/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Rust 1.88+](https://img.shields.io/badge/rust-1.88%2B-orange.svg)](https://www.rust-lang.org)
 [![Dependencies](https://deps.rs/repo/github/rangertaha/dig-rs/status.svg)](https://deps.rs/repo/github/rangertaha/dig-rs)
@@ -219,8 +219,8 @@ Differences:
 
 ## Documentation
 
-The docs site at https://rangertaha.github.io/dig-rs/ goes live once the
-Pages workflow is run. The library API is documented on
+The docs site is at
+https://rangertaha.github.io/dig-rs/. The library API is documented on
 [docs.rs](https://docs.rs/dig-rs). See also
 [CONTRIBUTING.md](CONTRIBUTING.md) and the [CHANGELOG](CHANGELOG.md).
 
